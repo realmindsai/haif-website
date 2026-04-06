@@ -14,10 +14,10 @@ interface Props {
 const { title, description, phaseNumber, bottomLine, lastReviewed = 'April 2026', schema } = Astro.props;
 
 const phases = [
-  { num: 1, name: 'Exploration', href: '/framework/exploration/' },
-  { num: 2, name: 'Preparation', href: '/framework/preparation/' },
-  { num: 3, name: 'Implementation', href: '/framework/implementation/' },
-  { num: 4, name: 'Sustainment', href: '/framework/sustainment/' },
+  { num: 1, name: 'Exploration', href: url('/framework/exploration/') },
+  { num: 2, name: 'Preparation', href: url('/framework/preparation/') },
+  { num: 3, name: 'Implementation', href: url('/framework/implementation/') },
+  { num: 4, name: 'Sustainment', href: url('/framework/sustainment/') },
 ];
 
 const currentIndex = phases.findIndex(p => p.num === phaseNumber);
