@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { url } from '../utils';
 
 const schema = {
   "@context": "https://schema.org",
@@ -308,6 +309,6 @@ const schema = {
   <p style="font-size: 0.85rem; color: var(--color-text-muted);">
     GRADE ratings assigned based on published systematic reviews including
     Lee et al. (2015), Cheong et al. (2013), and Cochrane methodology.
-    See <a href="/references/">full reference list</a>.
+    See <a href={url('/references/')}>full reference list</a>.
   </p>
 </BaseLayout>

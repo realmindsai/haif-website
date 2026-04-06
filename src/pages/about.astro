@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { url } from '../utils';
 
 const schema = {
   "@context": "https://schema.org",
@@ -77,10 +78,10 @@ const schema = {
     and acupuncturists — through four sequential phases:
   </p>
   <ol>
-    <li><a href="/framework/exploration/">Exploration</a> — identifying human and environmental factors</li>
-    <li><a href="/framework/preparation/">Preparation</a> — developing strategies for enablers and barriers</li>
-    <li><a href="/framework/implementation/">Implementation</a> — executing the plan with internal and external support</li>
-    <li><a href="/framework/sustainment/">Sustainment</a> — normalising practice into routine operations</li>
+    <li><a href={url('/framework/exploration/')}>Exploration</a> — identifying human and environmental factors</li>
+    <li><a href={url('/framework/preparation/')}>Preparation</a> — developing strategies for enablers and barriers</li>
+    <li><a href={url('/framework/implementation/')}>Implementation</a> — executing the plan with internal and external support</li>
+    <li><a href={url('/framework/sustainment/')}>Sustainment</a> — normalising practice into routine operations</li>
   </ol>
 
   <h3>Theoretical Foundations</h3>

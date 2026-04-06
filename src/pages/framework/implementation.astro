@@ -1,5 +1,6 @@
 ---
 import FrameworkLayout from '../../layouts/FrameworkLayout.astro';
+import { url } from '../../utils';
 
 const schema = {
   "@context": "https://schema.org",
@@ -253,9 +254,9 @@ const schema = {
     <ul>
       <li><a href="https://cfirguide.org/" target="_blank" rel="noopener">CFIR Guide</a> &mdash; constructs and matching tools for implementation research</li>
       <li><a href="https://jbi.global/" target="_blank" rel="noopener">Joanna Briggs Institute PACES</a> &mdash; online clinical audit tool</li>
-      <li><a href="/resources/">Training package templates</a></li>
-      <li><a href="/resources/">Audit and feedback report template</a></li>
-      <li><a href="/resources/">Staged rollout planning checklist</a></li>
+      <li><a href={url('/resources/')}>Training package templates</a></li>
+      <li><a href={url('/resources/')}>Audit and feedback report template</a></li>
+      <li><a href={url('/resources/')}>Staged rollout planning checklist</a></li>
     </ul>
   </div>
 

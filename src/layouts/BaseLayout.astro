@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import { url } from '../utils';
 
 interface Props {
   title: string;
@@ -34,7 +35,7 @@ const currentPath = Astro.url.pathname;
     <meta property="og:type" content="website" />
     <meta property="og:url" content={new URL(currentPath, Astro.site).href} />
     <meta name="robots" content="index, follow" />
-    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="sitemap" href={url('/sitemap-index.xml')} />
     {schema && (
       <script type="application/ld+json" set:html={JSON.stringify(schema)} />
     )}
@@ -45,18 +46,18 @@ const currentPath = Astro.url.pathname;
     <header class="site-header" role="banner">
       <div class="header-inner">
         <p class="site-title">
-          <a href="/">HAIF</a>
+          <a href={url('/')}>HAIF</a>
         </p>
         <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
           &#9776;
         </button>
         <nav class="main-nav" role="navigation" aria-label="Main">
-          <a href="/framework/" aria-current={currentPath.startsWith('/framework') ? 'page' : undefined}>Framework</a>
-          <a href="/examples/" aria-current={currentPath.startsWith('/examples') ? 'page' : undefined}>Examples</a>
-          <a href="/evidence/" aria-current={currentPath === '/evidence/' ? 'page' : undefined}>Evidence</a>
-          <a href="/faq/" aria-current={currentPath === '/faq/' ? 'page' : undefined}>FAQ</a>
-          <a href="/resources/" aria-current={currentPath === '/resources/' ? 'page' : undefined}>Resources</a>
-          <a href="/about/" aria-current={currentPath === '/about/' ? 'page' : undefined}>About</a>
+          <a href={url('/framework/')} aria-current={currentPath.startsWith('/framework') ? 'page' : undefined}>Framework</a>
+          <a href={url('/examples/')} aria-current={currentPath.startsWith('/examples') ? 'page' : undefined}>Examples</a>
+          <a href={url('/evidence/')} aria-current={currentPath === '/evidence/' ? 'page' : undefined}>Evidence</a>
+          <a href={url('/faq/')} aria-current={currentPath === '/faq/' ? 'page' : undefined}>FAQ</a>
+          <a href={url('/resources/')} aria-current={currentPath === '/resources/' ? 'page' : undefined}>Resources</a>
+          <a href={url('/about/')} aria-current={currentPath === '/about/' ? 'page' : undefined}>About</a>
         </nav>
       </div>
     </header>
@@ -79,9 +80,9 @@ const currentPath = Astro.url.pathname;
           NHMRC Translating Research into Practice Fellow
         </p>
         <p>
-          <a href="/about/">About</a> &middot;
-          <a href="/contact/">Contact</a> &middot;
-          <a href="/references/">References</a>
+          <a href={url('/about/')}>About</a> &middot;
+          <a href={url('/contact/')}>Contact</a> &middot;
+          <a href={url('/references/')}>References</a>
         </p>
       </div>
     </footer>

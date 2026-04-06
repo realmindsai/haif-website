@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { url } from '../../utils';
 ---
 
 <BaseLayout
@@ -8,9 +9,9 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
   lastReviewed="April 2026"
 >
   <nav class="breadcrumbs" aria-label="Breadcrumb">
-    <a href="/">Home</a>
+    <a href={url('/')}>Home</a>
     <span>/</span>
-    <a href="/examples/">Examples</a>
+    <a href={url('/examples/')}>Examples</a>
     <span>/</span>
     ED Acupuncture
   </nav>
@@ -30,7 +31,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
   <p>
     This example will document a <strong>registrar-led</strong> initiative to
     implement acupuncture in an emergency department setting. Unlike the
-    <a href="/examples/ponv-acupressure/">PONV acupressure case study</a>,
+    <a href={url('/examples/ponv-acupressure/')}>PONV acupressure case study</a>,
     which uses a nurse-led, non-invasive model, this example involves
     needle-based acupuncture delivered in an acute care environment.
   </p>
@@ -103,11 +104,11 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 
   <p>
     To be notified when this case study is published,
-    <a href="/contact/">contact us</a>.
+    <a href={url('/contact/')}>contact us</a>.
   </p>
 
   <div class="phase-nav">
-    <a href="/examples/">&larr; All Examples</a>
-    <a href="/examples/ponv-acupressure/">PONV Case Study &rarr;</a>
+    <a href={url('/examples/')}>&larr; All Examples</a>
+    <a href={url('/examples/ponv-acupressure/')}>PONV Case Study &rarr;</a>
   </div>
 </BaseLayout>

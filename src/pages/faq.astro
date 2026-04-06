@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { url } from '../utils';
 
 const faqs = [
   // --- About Hospital Acupuncture ---
@@ -264,7 +265,7 @@ const schema = {
 
   <div class="bottom-line">
     <strong>Need More Help?</strong>
-    If your question is not answered here, <a href="/contact/">contact us</a> or explore the
-    <a href="/framework/">HAIF framework</a> for detailed implementation guidance.
+    If your question is not answered here, <a href={url('/contact/')}>contact us</a> or explore the
+    <a href={url('/framework/')}>HAIF framework</a> for detailed implementation guidance.
   </div>
 </BaseLayout>

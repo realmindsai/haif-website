@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { url } from '../../utils';
 ---
 
 <BaseLayout
@@ -8,7 +9,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
   lastReviewed="April 2026"
 >
   <nav class="breadcrumbs" aria-label="Breadcrumb">
-    <a href="/">Home</a>
+    <a href={url('/')}>Home</a>
     <span>/</span>
     HAIF for Practitioners
   </nav>
@@ -30,7 +31,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       electroacupuncture, auricular acupuncture) require formal credentialling within
       the hospital system. The framework's Preparation phase covers how to navigate
       credentialling requirements and what documentation is needed.
-      <a href="/framework/preparation/">See Phase 2: Preparation &rarr;</a>
+      <a href={url('/framework/preparation/')}>See Phase 2: Preparation &rarr;</a>
     </li>
     <li>
       <strong>Scope of practice:</strong> Non-invasive modalities (wristbands, manual
@@ -43,7 +44,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       on interprofessional teamwork. The framework identifies roles for opinion leaders,
       champions, and external change agents. Practitioners often serve as external
       change agents providing clinical expertise.
-      <a href="/framework/exploration/">See Phase 1: Exploration &rarr;</a>
+      <a href={url('/framework/exploration/')}>See Phase 1: Exploration &rarr;</a>
     </li>
     <li>
       <strong>Staff attitudes:</strong> In Australian hospital surveys, 81% of staff
@@ -57,31 +58,31 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       documents how a nurse-led model worked in practice, including how acupuncture
       practitioners contributed to training, protocol development, and fidelity
       monitoring.
-      <a href="/examples/ponv-acupressure/">See PONV case study &rarr;</a>
+      <a href={url('/examples/ponv-acupressure/')}>See PONV case study &rarr;</a>
     </li>
   </ul>
 
   <h2>Start Here</h2>
   <p>
-    Read the <a href="/examples/ponv-acupressure/">PONV acupressure case study</a>
+    Read the <a href={url('/examples/ponv-acupressure/')}>PONV acupressure case study</a>
     to understand how implementation works in practice, then review the
-    <a href="/framework/exploration/">Exploration phase</a> to understand how
+    <a href={url('/framework/exploration/')}>Exploration phase</a> to understand how
     implementation teams are formed and where practitioner expertise fits. The
-    <a href="/evidence/">evidence summaries</a> will help you speak the language
+    <a href={url('/evidence/')}>evidence summaries</a> will help you speak the language
     of hospital-based evidence when engaging with clinical colleagues.
   </p>
 
   <h2>Key Resources for Practitioners</h2>
   <ul>
-    <li><a href="/evidence/">Modality comparison table with GRADE ratings</a></li>
-    <li><a href="/resources/">Intervention comparison card</a></li>
-    <li><a href="/examples/ponv-acupressure/">Northern Hospital case study</a></li>
-    <li><a href="/framework/">Full framework walkthrough</a></li>
-    <li><a href="/references/">Reference list for clinical discussions</a></li>
+    <li><a href={url('/evidence/')}>Modality comparison table with GRADE ratings</a></li>
+    <li><a href={url('/resources/')}>Intervention comparison card</a></li>
+    <li><a href={url('/examples/ponv-acupressure/')}>Northern Hospital case study</a></li>
+    <li><a href={url('/framework/')}>Full framework walkthrough</a></li>
+    <li><a href={url('/references/')}>Reference list for clinical discussions</a></li>
   </ul>
 
   <div class="phase-nav">
-    <a href="/">&larr; Home</a>
-    <a href="/examples/ponv-acupressure/">View Case Study &rarr;</a>
+    <a href={url('/')}>&larr; Home</a>
+    <a href={url('/examples/ponv-acupressure/')}>View Case Study &rarr;</a>
   </div>
 </BaseLayout>

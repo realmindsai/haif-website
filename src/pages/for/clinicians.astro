@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { url } from '../../utils';
 ---
 
 <BaseLayout
@@ -8,7 +9,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
   lastReviewed="April 2026"
 >
   <nav class="breadcrumbs" aria-label="Breadcrumb">
-    <a href="/">Home</a>
+    <a href={url('/')}>Home</a>
     <span>/</span>
     HAIF for Clinicians
   </nav>
@@ -31,7 +32,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       and vomiting outcomes based on the Cochrane systematic review (Lee et al., 2015).
       Rescue antiemetic reduction is rated
       <span class="grade grade-moderate">Moderate</span>.
-      <a href="/evidence/">See full evidence summaries &rarr;</a>
+      <a href={url('/evidence/')}>See full evidence summaries &rarr;</a>
     </li>
     <li>
       <strong>Safety profile:</strong> Side effects are mild, transient, and
@@ -44,7 +45,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       on timing (pre-operative vs. post-operative application), patient selection
       (risk factor-based targeting using Apfel scoring), and integration with
       existing PONV protocols.
-      <a href="/framework/preparation/">See Phase 2: Preparation &rarr;</a>
+      <a href={url('/framework/preparation/')}>See Phase 2: Preparation &rarr;</a>
     </li>
     <li>
       <strong>Time impact:</strong> In a US survey of 292 anaesthesia staff, only
@@ -55,31 +56,31 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       <strong>Training:</strong> Three differentiated training packages are available
       based on professional role, plus on-the-job training protocols covering correct
       PC6 location, application technique, monitoring, and documentation.
-      <a href="/framework/implementation/">See Phase 3: Implementation &rarr;</a>
+      <a href={url('/framework/implementation/')}>See Phase 3: Implementation &rarr;</a>
     </li>
   </ul>
 
   <h2>Start Here</h2>
   <p>
-    Review the <a href="/evidence/">evidence summaries page</a> for GRADE-rated
+    Review the <a href={url('/evidence/')}>evidence summaries page</a> for GRADE-rated
     data on all six modalities. Then read the
-    <a href="/examples/ponv-acupressure/">PONV acupressure case study</a> to see
+    <a href={url('/examples/ponv-acupressure/')}>PONV acupressure case study</a> to see
     how the framework was applied at Northern Hospital. If you are considering
     implementation at your institution, begin with the
-    <a href="/framework/exploration/">Exploration phase</a>.
+    <a href={url('/framework/exploration/')}>Exploration phase</a>.
   </p>
 
   <h2>Key Resources for Clinicians</h2>
   <ul>
-    <li><a href="/evidence/">GRADE-rated evidence summaries</a></li>
-    <li><a href="/resources/">Intervention comparison card</a></li>
-    <li><a href="/resources/">PONV data extraction template</a></li>
-    <li><a href="/resources/">Patient education materials</a></li>
-    <li><a href="/references/">Full reference list</a></li>
+    <li><a href={url('/evidence/')}>GRADE-rated evidence summaries</a></li>
+    <li><a href={url('/resources/')}>Intervention comparison card</a></li>
+    <li><a href={url('/resources/')}>PONV data extraction template</a></li>
+    <li><a href={url('/resources/')}>Patient education materials</a></li>
+    <li><a href={url('/references/')}>Full reference list</a></li>
   </ul>
 
   <div class="phase-nav">
-    <a href="/">&larr; Home</a>
-    <a href="/evidence/">View Evidence &rarr;</a>
+    <a href={url('/')}>&larr; Home</a>
+    <a href={url('/evidence/')}>View Evidence &rarr;</a>
   </div>
 </BaseLayout>

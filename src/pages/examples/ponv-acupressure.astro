@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { url } from '../../utils';
 ---
 
 <BaseLayout
@@ -8,9 +9,9 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
   lastReviewed="April 2026"
 >
   <nav class="breadcrumbs" aria-label="Breadcrumb">
-    <a href="/">Home</a>
+    <a href={url('/')}>Home</a>
     <span>/</span>
-    <a href="/examples/">Examples</a>
+    <a href={url('/examples/')}>Examples</a>
     <span>/</span>
     PONV Acupressure
   </nav>
@@ -329,7 +330,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 
   <!-- Navigation -->
   <div class="phase-nav">
-    <a href="/examples/">&larr; All Examples</a>
-    <a href="/framework/exploration/">Explore the Framework &rarr;</a>
+    <a href={url('/examples/')}>&larr; All Examples</a>
+    <a href={url('/framework/exploration/')}>Explore the Framework &rarr;</a>
   </div>
 </BaseLayout>

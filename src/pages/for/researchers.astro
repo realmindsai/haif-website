@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { url } from '../../utils';
 ---
 
 <BaseLayout
@@ -8,7 +9,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
   lastReviewed="April 2026"
 >
   <nav class="breadcrumbs" aria-label="Breadcrumb">
-    <a href="/">Home</a>
+    <a href={url('/')}>Home</a>
     <span>/</span>
     HAIF for Researchers
   </nav>
@@ -31,54 +32,54 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       Framework for Implementation Research (CFIR) for within-phase constructs
       including organisational readiness, structural characteristics, leadership
       engagement, access to knowledge, and fidelity monitoring.
-      <a href="/about/">See methodology details &rarr;</a>
+      <a href={url('/about/')}>See methodology details &rarr;</a>
     </li>
     <li>
       <strong>Evidence base:</strong> The framework draws on Cochrane-level systematic
       reviews (Lee et al., 2015), GRADE-rated evidence summaries, and validated
       assessment tools (CARI, FAME criteria). All evidence is presented with effect
       sizes, confidence intervals, and quality ratings.
-      <a href="/evidence/">See evidence summaries &rarr;</a>
+      <a href={url('/evidence/')}>See evidence summaries &rarr;</a>
     </li>
     <li>
       <strong>Implementation data:</strong> The PONV acupressure case study provides
       real-world implementation data including staff survey results (n=165),
       patient preference data (n=160), organisational readiness scores, and
       implementation strategy effectiveness comparisons.
-      <a href="/examples/ponv-acupressure/">See case study &rarr;</a>
+      <a href={url('/examples/ponv-acupressure/')}>See case study &rarr;</a>
     </li>
     <li>
       <strong>Assessment instruments:</strong> Validated tools used in HAIF include
       the modified CARI readiness checklist (Barwick, 2011), PONV data extraction
       templates, staff attitude surveys, and patient preference instruments.
-      <a href="/resources/">See available instruments &rarr;</a>
+      <a href={url('/resources/')}>See available instruments &rarr;</a>
     </li>
     <li>
       <strong>Research gaps:</strong> The ED acupuncture example (research in progress)
       extends the framework to acute care settings with a registrar-led model,
       addressing different credentialling, workflow, and scope-of-practice questions.
-      <a href="/examples/ed-acupuncture/">See upcoming research &rarr;</a>
+      <a href={url('/examples/ed-acupuncture/')}>See upcoming research &rarr;</a>
     </li>
   </ul>
 
   <h2>Start Here</h2>
   <p>
-    Review the <a href="/about/">About page</a> for the theoretical foundations
+    Review the <a href={url('/about/')}>About page</a> for the theoretical foundations
     of the framework, then read through the
-    <a href="/framework/">four framework phases</a> to understand the full
-    methodology. The <a href="/references/">reference list</a> provides the
+    <a href={url('/framework/')}>four framework phases</a> to understand the full
+    methodology. The <a href={url('/references/')}>reference list</a> provides the
     complete citation set. For collaboration enquiries, please
-    <a href="/contact/">contact Dr Zhen Zheng</a>.
+    <a href={url('/contact/')}>contact Dr Zhen Zheng</a>.
   </p>
 
   <h2>Key Resources for Researchers</h2>
   <ul>
-    <li><a href="/about/">Theoretical foundations (EPIS, CFIR)</a></li>
-    <li><a href="/evidence/">GRADE-rated evidence summaries</a></li>
-    <li><a href="/references/">Full reference list</a></li>
-    <li><a href="/resources/">Assessment instruments and templates</a></li>
-    <li><a href="/examples/ponv-acupressure/">Implementation case study with data</a></li>
-    <li><a href="/examples/ed-acupuncture/">Upcoming ED acupuncture research</a></li>
+    <li><a href={url('/about/')}>Theoretical foundations (EPIS, CFIR)</a></li>
+    <li><a href={url('/evidence/')}>GRADE-rated evidence summaries</a></li>
+    <li><a href={url('/references/')}>Full reference list</a></li>
+    <li><a href={url('/resources/')}>Assessment instruments and templates</a></li>
+    <li><a href={url('/examples/ponv-acupressure/')}>Implementation case study with data</a></li>
+    <li><a href={url('/examples/ed-acupuncture/')}>Upcoming ED acupuncture research</a></li>
   </ul>
 
   <h2>Key Publications</h2>
@@ -104,11 +105,11 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     </li>
   </ul>
   <p>
-    <a href="/references/">See complete reference list &rarr;</a>
+    <a href={url('/references/')}>See complete reference list &rarr;</a>
   </p>
 
   <div class="phase-nav">
-    <a href="/">&larr; Home</a>
-    <a href="/about/">About HAIF &rarr;</a>
+    <a href={url('/')}>&larr; Home</a>
+    <a href={url('/about/')}>About HAIF &rarr;</a>
   </div>
 </BaseLayout>

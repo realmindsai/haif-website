@@ -7,7 +7,8 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "bash scripts/build-pdfs.sh && astro build",
+    "build:pdfs": "bash scripts/build-pdfs.sh",
     "preview": "astro preview",
     "astro": "astro"
   },

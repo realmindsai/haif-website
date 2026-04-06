@@ -1,5 +1,6 @@
 ---
 import BaseLayout from './BaseLayout.astro';
+import { url } from '../utils';
 
 interface Props {
   title: string;
@@ -26,8 +27,8 @@ const nextPhase = currentIndex < phases.length - 1 ? phases[currentIndex + 1] : 
 
 <BaseLayout title={title} description={description} lastReviewed={lastReviewed} schema={schema}>
   <nav class="breadcrumbs" aria-label="Breadcrumb">
-    <a href="/">Home</a><span>&rsaquo;</span>
-    <a href="/framework/">Framework</a><span>&rsaquo;</span>
+    <a href={url('/')}>Home</a><span>&rsaquo;</span>
+    <a href={url('/framework/')}>Framework</a><span>&rsaquo;</span>
     {title}
   </nav>
 
@@ -57,12 +58,12 @@ const nextPhase = currentIndex < phases.length - 1 ? phases[currentIndex + 1] : 
     {prevPhase ? (
       <a href={prevPhase.href}>&larr; Phase {prevPhase.num}: {prevPhase.name}</a>
     ) : (
-      <a href="/framework/">&larr; Framework Overview</a>
+      <a href={url('/framework/')}>&larr; Framework Overview</a>
     )}
     {nextPhase ? (
       <a href={nextPhase.href}>Phase {nextPhase.num}: {nextPhase.name} &rarr;</a>
     ) : (
-      <a href="/examples/">View Examples &rarr;</a>
+      <a href={url('/examples/')}>View Examples &rarr;</a>
     )}
   </nav>
 </BaseLayout>

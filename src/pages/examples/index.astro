@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { url } from '../../utils';
 ---
 
 <BaseLayout
@@ -24,7 +25,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         nausea and vomiting at Northern Hospital, Victoria. A completed
         case study demonstrating all four phases.
       </p>
-      <a href="/examples/ponv-acupressure/">View case study &rarr;</a>
+      <a href={url('/examples/ponv-acupressure/')}>View case study &rarr;</a>
     </div>
 
     <div class="card">
@@ -43,6 +44,6 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     <strong>Have an Implementation Story?</strong>
     If you have implemented acupuncture or acupressure in a hospital setting
     and would like your experience featured as a case study,
-    <a href="/contact/">contact us</a>.
+    <a href={url('/contact/')}>contact us</a>.
   </div>
 </BaseLayout>

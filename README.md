@@ -1,43 +1,34 @@
-# Astro Starter Kit: Minimal
+# HAIF — Hospital Acupuncture Implementation Framework
 
-```sh
-npm create astro@latest -- --template minimal
+A methodology for integrating acupuncture and acupressure into hospital practice. Evidence-based. Practitioner-tested.
+
+**Live site:** https://realmindsai.github.io/haif-website/
+
+## What is HAIF?
+
+HAIF provides a 4-phase implementation framework (Exploration → Preparation → Implementation → Sustainment) based on the EPIS model from implementation science. It guides hospitals through the process of introducing acupuncture and acupressure services — from initial needs assessment through to long-term sustainment.
+
+The framework is application-agnostic: the same methodology applies whether implementing nurse-led acupressure for post-operative nausea (PONV) or registrar-led acupuncture in emergency departments.
+
+## Site Structure
+
+- **Framework** — the 4 EPIS phases, each with collapsible detail sections and downloadable checklists
+- **Examples** — real-world application case studies (PONV acupressure at Northern Hospital, Victoria)
+- **Audience paths** — tailored entry points for hospital administrators, clinicians, acupuncture practitioners, and researchers
+- **Evidence** — GRADE-rated evidence summaries with Cochrane citations
+- **Resources** — downloadable PDFs: phase checklists, clinical decision aids, staff surveys
+
+## Development
+
+Requires Node >= 22.12.0.
+
+```bash
+npm install
+npm run dev        # Dev server at localhost:4321
+npm run build      # Production build to dist/
+npm run preview    # Preview production build
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Author
 
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
-
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
-
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
-
-Any static assets, like images, can be placed in the `public/` directory.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+Dr Zhen Zheng, PhD — RMIT University, NHMRC Translating Research into Practice Fellow.

@@ -1,5 +1,6 @@
 ---
 import FrameworkLayout from '../../layouts/FrameworkLayout.astro';
+import { url } from '../../utils';
 
 const schema = {
   "@context": "https://schema.org",
@@ -405,11 +406,11 @@ const schema = {
   <div class="downloads">
     <h3>Phase 1 Resources</h3>
     <ul>
-      <li><a href="/resources/">PONV risk self-assessment checklist</a></li>
-      <li><a href="/resources/">Data extraction template (Excel)</a></li>
-      <li><a href="/resources/">Modified CARI readiness checklist</a></li>
-      <li><a href="/resources/">Sample staff survey questions</a></li>
-      <li><a href="/resources/">Patient survey results and template</a></li>
+      <li><a href={url('/resources/')}>PONV risk self-assessment checklist</a></li>
+      <li><a href={url('/resources/')}>Data extraction template (Excel)</a></li>
+      <li><a href={url('/resources/')}>Modified CARI readiness checklist</a></li>
+      <li><a href={url('/resources/')}>Sample staff survey questions</a></li>
+      <li><a href={url('/resources/')}>Patient survey results and template</a></li>
     </ul>
   </div>
 
